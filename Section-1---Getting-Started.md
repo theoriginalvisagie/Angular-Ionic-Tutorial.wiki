@@ -34,3 +34,14 @@ All of these allow you to build one codebase and use it across multiple platform
 
 ![Diagram1](https://user-images.githubusercontent.com/67701001/164709763-fc37ce94-e1fd-4d06-bcff-899c67ad1a01.jpg)
 
+## An Ionic Project
+
+Code can be written in vanilla JavaScript or a front-end framework i.e. Angular
+
+1. Your Code.
+2. Front-end Framework(optional).
+3. Ionic Framework (Components are built with Stencil).
+4. Capacitor (Acts as a bridge between Web App and Native App).
+
+
+
