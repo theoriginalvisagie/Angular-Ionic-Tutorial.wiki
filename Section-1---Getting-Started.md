@@ -23,3 +23,11 @@ Ionic CLI works with other CLI's like the Angular CLI. The CLI allows for:
 
 # Understanding The Ionic Ecosystem
 
+Ionic has 3 main "Components", Web Components, Tools and CLI.
+  * Web Components are the "HTML" elements you see on the screen/UI.
+  `<ion-card> <ion-avatar> <ion-icon>`
+
+  * The Tools are used to "convert" a Web app into a Native Mobile App.
+  * CLI is used to speed up the development of your app
+
+All of these allow you to build one codebase and use it across multiple platforms.
