@@ -32,4 +32,5 @@ Ionic has 3 main "Components", Web Components, Tools and CLI.
 
 All of these allow you to build one codebase and use it across multiple platforms.
 
+![Diagram1](https://user-images.githubusercontent.com/67701001/164709763-fc37ce94-e1fd-4d06-bcff-899c67ad1a01.jpg)
 
