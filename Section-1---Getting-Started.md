@@ -1,6 +1,6 @@
 # Getting Started:
 
-## What is Ionic?
+# What is Ionic?
 
 Ionic is used to have one codebase (CSS, JavaScript and HTML) to generate Web Apps, Progressive Web Apps, IOS and Android Apps.
 
