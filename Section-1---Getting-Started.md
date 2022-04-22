@@ -31,3 +31,5 @@ Ionic has 3 main "Components", Web Components, Tools and CLI.
   * CLI is used to speed up the development of your app
 
 All of these allow you to build one codebase and use it across multiple platforms.
+
+
