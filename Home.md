@@ -2,7 +2,7 @@
 
 ## Resources Needed.
 * [VS Code](https://code.visualstudio.com/download)
-* [Node.js (Not v17)](https://nodejs.org/en/download/) (Not v17)
+* [Node.js](https://nodejs.org/en/download/) (Not v17)
 * Ionic CLI
 * Angular CLI
 
