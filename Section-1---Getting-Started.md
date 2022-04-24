@@ -81,6 +81,7 @@ ionic start
   * Select Angular as framework
   * Follow the steps and give your project a name.
   * For now select the blank template.
+  * If you want when prompted, you can create an ionic account, but it's not required.
 
 3. When asked to use Ionic app flow, simply select no.
 4. Navigate into your project folder within the command line and type in:
