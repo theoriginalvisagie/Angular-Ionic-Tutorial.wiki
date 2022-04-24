@@ -2,6 +2,9 @@
 
 ## Resources Needed.
 * [VS Code](https://code.visualstudio.com/download)
+  * Extensions (optional)
+    1. Angular Essentials
+    2. Material Icon Theme
 * [Node.js](https://nodejs.org/en/download/) (Not v17)
 * [Ionic CLI](https://ionicframework.com/docs/intro/cli)
 * Angular CLI
