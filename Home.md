@@ -3,7 +3,7 @@
 ## Resources Needed.
 * [VS Code](https://code.visualstudio.com/download)
 * [Node.js](https://nodejs.org/en/download/) (Not v17)
-* Ionic CLI
+* [Ionic CLI](https://ionicframework.com/docs/intro/cli)
 * Angular CLI
 
 ## Section 1 - Getting Started:
