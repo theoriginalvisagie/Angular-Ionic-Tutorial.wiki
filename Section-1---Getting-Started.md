@@ -90,3 +90,19 @@ ionic serve
 ```
  * Ionic Serve runs the app in your browser.
  * To quite the app head over to your command line and hit "ctrl+c".
+
+### Inside the project folder.
+
+Navigate to app/home.
+in Here are all the files you will be using to build your app. Files that end with a .html extension are your html files that will be surfaced to the user (the look of your app). They contain the Ionic Web Components we learned about earlier.
+EX.
+
+```
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      Ionic Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+```
