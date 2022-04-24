@@ -89,3 +89,4 @@ ionic start
 ionic serve
 ```
  * Ionic Serve runs the app in your browser.
+ * To quite the app head over to your command line and hit "ctrl+c".
