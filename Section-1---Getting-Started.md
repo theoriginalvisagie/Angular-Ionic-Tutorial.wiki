@@ -43,5 +43,18 @@ Code can be written in vanilla JavaScript or a front-end framework i.e. Angular
 3. Ionic Framework (Components are built with Stencil).
 4. Capacitor (Acts as a bridge between Web App and Native App).
 
+# What is Angular?
+
+Angular is a framework that makes development of JavaScript Web Apps easier in a single page application. Pages are re-rendered through JavaScript an gives the illusion of pages being reloaded or navigation.
+
+Angular helps with two main points:
+* State/Data management
+* Routing/Navigation
 
 
+***
+
+### Side Note:
+Ionic works with vanilla JavaScript or other front end frameworks i.e. React/Vue.
+
+***
