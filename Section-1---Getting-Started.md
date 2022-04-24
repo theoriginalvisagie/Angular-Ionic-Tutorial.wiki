@@ -58,3 +58,7 @@ Angular helps with two main points:
 Ionic works with vanilla JavaScript or other front end frameworks i.e. React/Vue.
 
 ***
+
+# First Ionic App.
+
+Install recourses from main page 
