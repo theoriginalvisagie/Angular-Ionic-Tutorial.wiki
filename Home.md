@@ -1,4 +1,10 @@
-# Notes on Anugular Ionic Udemy Course:
+# Notes on Angular Ionic Udemy Course:
+
+## Resources Needed.
+* [VS Code](https://code.visualstudio.com/download)
+* [Node.js (Not v17)](https://nodejs.org/en/download/) (Not v17)
+* Ionic CLI
+* Angular CLI
 
 ## Section 1 - Getting Started:
 
