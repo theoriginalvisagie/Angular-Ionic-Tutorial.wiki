@@ -61,4 +61,14 @@ Ionic works with vanilla JavaScript or other front end frameworks i.e. React/Vue
 
 # First Ionic App.
 
-Install recourses from main page 
+Install recourses from main page [Resources Needed](https://github.com/theoriginalvisagie/Angular-Ionic-Tutorial/wiki#resources-needed) section.
+
+***
+Launch your command line tool as admin.
+***
+
+1. Run the following command in a command line tool, i.e. CMD/PowerShell.
+```
+npm install -g ionic
+```
+  * the "-g" installs Ionic CLI globally on your machine.
