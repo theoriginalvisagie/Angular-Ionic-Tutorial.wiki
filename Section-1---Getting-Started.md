@@ -72,3 +72,19 @@ Launch your command line tool as admin.
 npm install -g ionic
 ```
   * the "-g" installs Ionic CLI globally on your machine.
+
+2. Within your command line navigate to the folder that you wish to store your project in and then write the following line of code.
+```
+ionic start
+```
+  * When asked if you want to use the app creation wizard, select no.
+  * Select Angular as framework
+  * Follow the steps and give your project a name.
+  * For now select the blank template.
+
+3. When asked to use Ionic app flow, simply select no.
+4. Navigate into your project folder within the command line and type in:
+```
+ionic serve
+```
+ * Ionic Serve runs the app in your browser.
