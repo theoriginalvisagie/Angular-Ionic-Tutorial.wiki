@@ -114,7 +114,10 @@ A little bit more on [Ionic Web Components](https://ionicframework.com/docs/comp
 You could compile your code to native code using Capacitor/Cordova ex, Java for Android or Object C / Swift for IOS.
 Your app can be wrapped in a web view that displays within a native "container" on your device. 
 
-Ionic uses a mobile app "shell" that contains your web app within it. Cordova/Capacitor gives you a bridge to be able to use native functionality within your web app i.e. GPS.
+Ionic uses a mobile app "shell" that contains your web app within it. Cordova/Capacitor gives you a bridge to be able to use native functionality within your web app i.e. GPS or camera.
+
 ![Screenshot 2022-04-29 112750](https://user-images.githubusercontent.com/67701001/165919142-f5cd9ccc-dd86-4344-a459-5f1deb5995b4.jpg)
+
+
 
 
