@@ -109,7 +109,7 @@ EX.
 
 A little bit more on [Ionic Web Components](https://ionicframework.com/docs/components)
 
-## Building Native Apps With Ionic:
+# Building Native Apps With Ionic:
 
 You could compile your code to native code using Capacitor/Cordova ex, Java for Android or Object C / Swift for IOS.
 Your app can be wrapped in a web view that displays within a native "container" on your device. 
